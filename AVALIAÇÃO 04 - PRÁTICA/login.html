@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Doce Órbita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-conta">
+    <header class="cabecalho" id="inicio">
+        <div class="container navegacao">
+            <a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">✦</span> Doce Órbita</a>
+            <div class="acoes"><button class="menu-btn" id="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button></div>
+            <nav class="links" id="menu" aria-label="Navegação principal"><a href="index.html">Início</a><a href="produto.html">Produtos</a><a href="index.html#contato">Contato</a><a href="login.html" aria-current="page">Entrar</a><a href="new.html">Cadastro</a></nav>
+        </div>
+    </header>
+    <main class="container secao conta-grid">
+        <section class="conta-apresentacao" aria-labelledby="titulo-conta">
+            <span class="rotulo">Doce Órbita · Login</span>
+            <h1 id="titulo-conta">Bem-vindo de volta.</h1>
+            <p class="subtexto">Um espaço para experimentar a área do cliente da nossa confeitaria.</p>
+            <p class="nota">Projeto acadêmico. Use somente dados e senhas fictícios. Não existe banco de dados nem envio de informações.</p>
+            <a class="botao botao-secundario" href="index.html">← Voltar ao início</a>
+        </section>
+        <section aria-label="Formulário de login">
+            <form class="formulario" id="form-conta">
+                <h2>Login</h2>
+                <div class="campo"><label for="email-demo">E-mail fictício</label><input type="email" id="email-demo" name="email" placeholder="cliente@example.com" required></div>
+                <div class="campo"><label for="senha-demo">Senha de teste</label><input type="password" id="senha-demo" minlength="6" maxlength="80" autocomplete="off" placeholder="Use uma senha inventada" required></div>
+                <button class="botao" type="submit">Simular entrada</button>
+                <p class="retorno" id="retorno" role="status"></p>
+                <p class="conta-link"><a href="new.html">Ainda não tem conta? Cadastre-se</a></p>
+                <a href="produto.html">Ver produtos →</a>
+            </form>
+        </section>
+    </main>
+    <footer><div class="container rodape"><a class="marca" href="index.html">✦ Doce Órbita</a><p>© 2026 · Projeto acadêmico de Web Design.</p><a href="index.html">Voltar ao início</a></div></footer>
+    <script>
+        // Menu responsivo e formulário exclusivamente demonstrativo.
+        const menu = document.getElementById('menu');
+        const menuBtn = document.getElementById('menu-btn');
+        menuBtn.addEventListener('click', () => {
+            const aberto = menu.classList.toggle('aberto');
+            menuBtn.setAttribute('aria-expanded', String(aberto));
+            menuBtn.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+            menuBtn.textContent = aberto ? '×' : '☰';
+        });
+        document.getElementById('form-conta').addEventListener('submit', evento => {
+            evento.preventDefault();
+            const retorno = document.getElementById('retorno');
+            
+            retorno.textContent = 'Entrada simulada. Nenhuma autenticação real foi realizada.';
+            evento.target.reset();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,617 @@
+/* 1. Identidade visual e estilos gerais */
+:root {
+    --creme: #fff8ef;
+    --branco: #fffdf9;
+    --texto: #30221e;
+    --suave: #69554f;
+    --vinho: #762b40;
+    --rosa: #f8dce1;
+    --linha: #e9d9cd;
+    --verde: #345c4b;
+    --raio: 22px;
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    background: var(--creme);
+    color: var(--texto);
+    font: 1rem/1.65 system-ui, sans-serif;
+}
+h1, h2, h3, p, figure {
+    margin: 0;
+}
+h1, h2, h3 {
+    line-height: 1.12;
+}
+h1, h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 500;
+}
+h1 {
+    font-size: clamp(2.7rem, 6vw, 5.4rem);
+    letter-spacing: -.055em;
+}
+h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    letter-spacing: -.04em;
+}
+h3 {
+    font-size: 1.25rem;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+button, input, select, textarea {
+    font: inherit;
+}
+button {
+    cursor: pointer;
+}
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+:focus-visible {
+    outline: 3px solid #b05a23;
+    outline-offset: 4px;
+}
+.container {
+    width: min(100% - 2rem, 1160px);
+    margin-inline: auto;
+}
+.secao {
+    padding-block: 4rem;
+}
+.rotulo {
+    color: var(--vinho);
+    font-size: .77rem;
+    font-weight: 800;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+}
+.subtexto {
+    color: var(--suave);
+    max-width: 58ch;
+}
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    min-height: 48px;
+    padding: .75rem 1.3rem;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    background: var(--vinho);
+    color: white;
+    font-weight: 700;
+    transition: background .2s, transform .2s;
+    text-align: center;
+}
+.botao:hover {
+    background: #582032;
+    transform: translateY(-2px);
+}
+.botao-secundario {
+    background: transparent;
+    color: var(--vinho);
+    border-color: var(--vinho);
+}
+.botao-secundario:hover {
+    background: var(--rosa);
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* 2. Cabeçalho e navegação */
+.cabecalho {
+    background: var(--creme);
+    border-bottom: 1px solid var(--linha);
+}
+.navegacao {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-block: .9rem;
+}
+.marca {
+    display: inline-flex;
+    align-items: center;
+    gap: .65rem;
+    font: bold 1.45rem Georgia, serif;
+    color: var(--vinho);
+}
+.marca-icone {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    background: var(--vinho);
+    color: white;
+    border-radius: 50%;
+    font: 1.5rem Georgia, serif;
+}
+.acoes {
+    display: flex;
+    gap: .5rem;
+    align-items: center;
+}
+.menu-btn {
+    border: 1px solid var(--linha);
+    border-radius: 50%;
+    width: 46px;
+    height: 46px;
+    background: transparent;
+    color: var(--texto);
+    font-size: 1.25rem;
+}
+.links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: .5rem;
+}
+.links.aberto {
+    display: flex;
+}
+.links a {
+    padding: .6rem .2rem;
+    font-weight: 650;
+}
+.links a:hover {
+    color: var(--vinho);
+    text-decoration: underline;
+}
+.sacola {
+    background: var(--rosa);
+    border: 0;
+    border-radius: 50px;
+    min-height: 46px;
+    padding: .6rem .95rem;
+    color: var(--vinho);
+    font-weight: 750;
+}
+.contador {
+    display: inline-grid;
+    place-items: center;
+    background: var(--vinho);
+    color: white;
+    min-width: 24px;
+    min-height: 24px;
+    padding-inline: 4px;
+    border-radius: 30px;
+    font-size: .8rem;
+}
+
+/* 3. Hero: layout fluido, imagem e chamada para ação */
+.hero {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+    padding-block: 3rem;
+}
+.hero-texto {
+    display: grid;
+    gap: 1.25rem;
+    justify-items: start;
+}
+.hero h1 em {
+    color: var(--vinho);
+    font-weight: inherit;
+}
+.hero-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+.hero-arte {
+    position: relative;
+}
+.hero-arte img {
+    width: 100%;
+    border-radius: 46% 46% var(--raio) var(--raio);
+    background: var(--rosa);
+}
+.selo {
+    position: absolute;
+    bottom: 1rem;
+    right: .7rem;
+    padding: .65rem 1rem;
+    background: var(--branco);
+    border-radius: 50px;
+    font-weight: 750;
+    font-size: .8rem;
+    color: var(--verde);
+    box-shadow: 0 5px 25px #30221e18;
+}
+.faixa {
+    background: var(--vinho);
+    color: white;
+    padding-block: 1rem;
+}
+.faixa .container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .5rem 2rem;
+    text-align: center;
+    font-weight: 600;
+    font-size: .9rem;
+}
+.faixa span::before {
+    content: '✦';
+    margin-right: .6rem;
+    color: #ffccd5;
+}
+
+/* 4. Produtos */
+.secao-titulo {
+    display: grid;
+    gap: .65rem;
+    margin-bottom: 2rem;
+}
+.produtos {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+}
+.produto {
+    background: var(--branco);
+    border: 1px solid var(--linha);
+    border-radius: var(--raio);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform .2s, box-shadow .2s;
+}
+.produto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px #762b4010;
+}
+.produto img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+.produto-info {
+    padding: 1.25rem;
+    display: grid;
+    gap: .65rem;
+    flex: 1;
+}
+.produto-info p {
+    color: var(--suave);
+}
+.produto-rodape {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: auto;
+    padding-top: .6rem;
+}
+.preco {
+    color: var(--vinho);
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+.adicionar {
+    border: 1px solid var(--vinho);
+    border-radius: 50px;
+    background: transparent;
+    color: var(--vinho);
+    min-height: 44px;
+    padding: .5rem 1rem;
+    font-weight: 750;
+}
+.adicionar:hover {
+    background: var(--vinho);
+    color: white;
+}
+
+/* 5. Sobre, contato e rodapé */
+.sobre {
+    background: #f4e5d5;
+}
+.sobre-grid {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+}
+.sobre-grid figure img {
+    width: 100%;
+    border-radius: var(--raio);
+}
+.sobre-texto {
+    display: grid;
+    gap: 1rem;
+}
+.diferenciais {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: grid;
+    gap: .75rem;
+}
+.diferenciais li {
+    padding: .75rem 0;
+    border-bottom: 1px solid #dbc9b8;
+}
+.diferenciais li::before {
+    content: '✦';
+    color: var(--vinho);
+    margin-right: .65rem;
+}
+.contato-grid {
+    display: grid;
+    gap: 2rem;
+    align-items: start;
+}
+.contato-texto {
+    display: grid;
+    gap: 1rem;
+}
+.formulario {
+    background: var(--branco);
+    border: 1px solid var(--linha);
+    border-radius: var(--raio);
+    padding: clamp(1.15rem, 4vw, 2rem);
+    display: grid;
+    gap: 1rem;
+}
+.campo {
+    display: grid;
+    gap: .3rem;
+    min-width: 0;
+}
+label {
+    font-weight: 700;
+    font-size: .9rem;
+}
+input, select, textarea {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #cdb8ad;
+    border-radius: 10px;
+    background: white;
+    color: var(--texto);
+    padding: .75rem;
+}
+textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+.nota {
+    font-size: .83rem;
+    color: var(--suave);
+}
+.retorno {
+    color: var(--verde);
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+footer {
+    background: #30221e;
+    color: #fff8ef;
+    padding-block: 2rem;
+}
+.rodape {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+.rodape .marca {
+    color: #fff8ef;
+}
+.rodape p {
+    font-size: .85rem;
+    color: #e0c9bc;
+}
+
+/* 6. Modal de carrinho e feedback de interação */
+dialog {
+    color: var(--texto);
+    background: var(--branco);
+    width: min(92vw, 510px);
+    max-height: 88vh;
+    border: 0;
+    border-radius: var(--raio);
+    padding: 1.5rem;
+    box-shadow: 0 20px 70px #0004;
+}
+dialog::backdrop {
+    background: #30221e99;
+}
+.modal-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.modal-topo h2 {
+    font-size: 2rem;
+}
+.fechar {
+    background: var(--rosa);
+    border: 0;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 1.6rem;
+    color: var(--vinho);
+}
+#itens-carrinho {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+.item-carrinho {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    border-bottom: 1px solid var(--linha);
+    padding-block: .85rem;
+}
+.quantidade {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+}
+.quantidade button {
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    width: 40px;
+    height: 40px;
+    background: white;
+    color: var(--vinho);
+    font-weight: bold;
+}
+.total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: 800;
+    padding-block: .8rem;
+}
+#finalizar {
+    width: 100%;
+}
+#finalizar:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+}
+.aviso {
+    position: fixed;
+    z-index: 5;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100% - 2rem);
+    background: var(--verde);
+    color: white;
+    border-radius: 12px;
+    padding: .75rem 1rem;
+    box-shadow: 0 5px 20px #0002;
+}
+[hidden] {
+    display: none !important;
+}
+
+/* 7. Media Queries: celular, tablet e desktop */
+@media (max-width: 599px) {
+    .secao {
+        padding-block: 3rem;
+    }
+    .marca {
+        font-size: 1.2rem;
+    }
+    .marca-icone {
+        width: 34px;
+        height: 34px;
+    }
+    .navegacao {
+        gap: .6rem;
+    }
+    .hero-acoes {
+        width: 100%;
+    }
+    .hero-acoes .botao {
+        flex: 1 1 100%;
+    }
+}
+@media (min-width: 600px) and (max-width: 1023px) {
+    .container {
+        width: min(100% - 3rem, 1160px);
+    }
+    .hero {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .sobre-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (min-width: 1024px) {
+    .container {
+        width: min(100% - 5rem, 1160px);
+    }
+    .navegacao {
+        flex-wrap: nowrap;
+    }
+    .links, .links.aberto {
+        display: flex;
+        width: auto;
+        flex-direction: row;
+        gap: 1.6rem;
+        order: 0;
+    }
+    .acoes {
+        order: 1;
+    }
+    .menu-btn {
+        display: none;
+    }
+    .hero {
+        grid-template-columns: 1.05fr .95fr;
+        gap: 4rem;
+        padding-block: 4.5rem;
+    }
+    .produtos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .sobre-grid, .contato-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4rem;
+    }
+    .secao {
+        padding-block: 5rem;
+    }
+}
+@media (min-width: 1440px) {
+    .hero {
+        padding-block: 5.5rem;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+
+/* 8. Páginas complementares: catálogo, login e cadastro */
+.links a[aria-current="page"] { color: var(--vinho); text-decoration: underline; text-underline-offset: .35rem; }
+.pagina-intro { display: grid; gap: 1rem; padding-bottom: 2rem; }
+.pagina-conta { min-height: 100vh; display: flex; flex-direction: column; }
+.pagina-conta main { flex: 1; }
+.conta-grid { display: grid; gap: 2rem; align-items: center; }
+.conta-apresentacao { display: grid; gap: 1.25rem; justify-items: start; }
+.conta-link a { color: var(--vinho); font-weight: 700; text-decoration: underline; }
+@media (min-width: 768px) { .conta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .links, .links.aberto { gap: 1.1rem; } }

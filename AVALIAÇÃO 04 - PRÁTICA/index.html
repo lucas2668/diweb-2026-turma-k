@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Doce Órbita: confeitaria artesanal, bolos, brownies e sobremesas para celebrar pequenos momentos.">
+    <meta name="theme-color" content="#fff8ef">
+    <title>Doce Órbita | Confeitaria artesanal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho e navegação interna da landing page -->
+    <header class="cabecalho" id="inicio">
+        <div class="container navegacao">
+            <a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">✦</span> Doce Órbita</a>
+            <div class="acoes">
+                <button class="sacola" id="abrir-carrinho" type="button" aria-haspopup="dialog">Sacola <span class="contador" id="contador">0</span></button>
+                <button class="menu-btn" id="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+            </div>
+            <nav class="links" id="menu" aria-label="Navegação principal">
+                <a href="index.html" aria-current="page">Início</a><a href="produto.html">Produtos</a><a href="index.html#contato">Contato</a><a href="login.html">Entrar</a><a href="new.html">Cadastro</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- Hero: apresentação e CTA principal -->
+        <section class="container hero" aria-labelledby="titulo-hero">
+            <div class="hero-texto">
+                <p class="rotulo">Confeitaria artesanal · Brasília</p>
+                <h1 id="titulo-hero">Um universo de <em>pequenas delícias.</em></h1>
+                <p class="subtexto">Bolos, brownies e sobremesas preparados com carinho para transformar um dia comum em uma ocasião especial.</p>
+                <div class="hero-acoes"><a class="botao" href="#cardapio">Explorar cardápio <span aria-hidden="true">↗</span></a><a class="botao botao-secundario" href="#contato">Fazer encomenda</a></div>
+            </div>
+            <figure class="hero-arte">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNjAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZjVkNWQ5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjllNWQzIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImNha2UiIHgyPSIxIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iI2U3OWJhYyIvPjxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiNmOGM3Y2YiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNkOTg2OWIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjYwMCIgZmlsbD0idXJsKCNiZykiLz48Y2lyY2xlIGN4PSIzMDAiIGN5PSIyNjciIHI9IjIwNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmM2U5IiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzMDAiIGN5PSIyNjciIHI9IjE4MSIgZmlsbD0iI2ZmZjRlNyIgb3BhY2l0eT0iLjQ4Ii8+PHBhdGggZD0iTTAgNDUwUTMwMCA0MDggNjAwIDQ1MFY2MDBIMFoiIGZpbGw9IiNlOWI3YjYiLz48ZWxsaXBzZSBjeD0iMzAwIiBjeT0iNTE3IiByeD0iMjE1IiByeT0iMzciIGZpbGw9IiM4OTUxNWIiIG9wYWNpdHk9Ii4xNiIvPjxwYXRoIGQ9Ik0yNzQgNDQ0SDMyNlY1MDZIMjc0WiIgZmlsbD0iI2IzN2Y2NiIvPjxlbGxpcHNlIGN4PSIzMDAiIGN5PSI1MDgiIHJ4PSIxMDgiIHJ5PSIxOCIgZmlsbD0iI2IzN2Y2NiIvPjxlbGxpcHNlIGN4PSIzMDAiIGN5PSI0NDgiIHJ4PSIyMDAiIHJ5PSIzMCIgZmlsbD0iI2ZmZjllZSIvPjxlbGxpcHNlIGN4PSIzMDAiIGN5PSI0NDMiIHJ4PSIxODUiIHJ5PSIyMiIgZmlsbD0iI2U3YzRhZSIvPjxwYXRoIGQ9Ik0xNDAgMjYzVjQxNUMxNDAgNDYwIDQ2MCA0NjAgNDYwIDQxNVYyNjNaIiBmaWxsPSJ1cmwoI2Nha2UpIi8+PHBhdGggZD0iTTE0MCAzMzhDMjAwIDM3NSA0MDAgMzc1IDQ2MCAzMzhWMzU3QzQwMCAzOTQgMjAwIDM5NCAxNDAgMzU3WiIgZmlsbD0iI2ZmZjBlNCIvPjxwYXRoIGQ9Ik0xNDAgMzk4QzIxMCA0MzYgMzkwIDQzNiA0NjAgMzk4VjQxNUMzOTAgNDUyIDIxMCA0NTIgMTQwIDQxNVoiIGZpbGw9IiNiZDYxNzgiIG9wYWNpdHk9Ii40NSIvPjxlbGxpcHNlIGN4PSIzMDAiIGN5PSIyNjMiIHJ4PSIxNjAiIHJ5PSI1OSIgZmlsbD0iI2ZmZTdkYyIvPjxwYXRoIGQ9Ik0xNDAgMjYzUTE1OCAzMDYgMTc4IDI4NFQyMTYgMjg5VDI1NCAyOThUMjkyIDI5OVQzMzAgMjk3VDM2OCAyODhUNDA2IDI4MlQ0NjAgMjYzVjI3OVE0NDAgMzIwIDQyMCAyOTlUMzgyIDMxM1QzNDQgMzE4VDMwNiAzMThUMjY4IDMxN1QyMzAgMzExVDE5MiAzMDJUMTQwIDI3OVoiIGZpbGw9IiNmZmYwZTQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTIgMjA3KSBzY2FsZSgxLjA1KSI+PHBhdGggZD0iTTAgOEMtMjgtMjItNDMgOS0yMiAzMkwwIDU0IDIyIDMyQzQzIDkgMjgtMjIgMCA4WiIgZmlsbD0iI2FkM2M1MSIvPjxwYXRoIGQ9Ik0wIDgtMTctOCAwLTQgMTUtMTAgOCA3IDAgMTJaIiBmaWxsPSIjNDA2NDRiIi8+PGcgZmlsbD0iI2Y0YmI5ZSI+PGNpcmNsZSBjeD0iLTEzIiBjeT0iMTUiIHI9IjIiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE4IiByPSIyIi8+PGNpcmNsZSBjeD0iMCIgY3k9IjMxIiByPSIyIi8+PC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMTggMTk1KSBzY2FsZSgxLjEpIj48cGF0aCBkPSJNMCA4Qy0yOC0yMi00MyA5LTIyIDMyTDAgNTQgMjIgMzJDNDMgOSAyOC0yMiAwIDhaIiBmaWxsPSIjYWQzYzUxIi8+PHBhdGggZD0iTTAgOC0xNy04IDAtNCAxNS0xMCA4IDcgMCAxMloiIGZpbGw9IiM0MDY0NGIiLz48ZyBmaWxsPSIjZjRiYjllIj48Y2lyY2xlIGN4PSItMTMiIGN5PSIxNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTgiIHI9IjIiLz48Y2lyY2xlIGN4PSIwIiBjeT0iMzEiIHI9IjIiLz48L2c+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM2OSAyMjQpIHNjYWxlKDAuNzUpIj48cGF0aCBkPSJNMCA4Qy0yOC0yMi00MyA5LTIyIDMyTDAgNTQgMjIgMzJDNDMgOSAyOC0yMiAwIDhaIiBmaWxsPSIjYWQzYzUxIi8+PHBhdGggZD0iTTAgOC0xNy04IDAtNCAxNS0xMCA4IDcgMCAxMloiIGZpbGw9IiM0MDY0NGIiLz48ZyBmaWxsPSIjZjRiYjllIj48Y2lyY2xlIGN4PSItMTMiIGN5PSIxNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTgiIHI9IjIiLz48Y2lyY2xlIGN4PSIwIiBjeT0iMzEiIHI9IjIiLz48L2c+PC9nPjxwYXRoIGQ9Ik05NiAxMjEgUTk4IDE0MyAxMjAgMTQ1IFE5OCAxNDcgOTYgMTY5IFE5NCAxNDcgNzIgMTQ1IFE5NCAxNDMgOTYgMTIxWiIgZmlsbD0iI2ZmZmFmMCIvPjxwYXRoIGQ9Ik00ODAgNzYgUTQ4MiAxMDMgNTA5IDEwNSBRNDgyIDEwNyA0ODAgMTM0IFE0NzggMTA3IDQ1MSAxMDUgUTQ3OCAxMDMgNDgwIDc2WiIgZmlsbD0iI2ZmZmFmMCIvPjxwYXRoIGQ9Ik01MjAgMzAwIFE1MjIgMzEzIDUzNSAzMTUgUTUyMiAzMTcgNTIwIDMzMCBRNTE4IDMxNyA1MDUgMzE1IFE1MTggMzEzIDUyMCAzMDBaIiBmaWxsPSIjYTM1YjcyIi8+PHBhdGggZD0iTTc1IDM1MSBRNzcgMzYzIDg5IDM2NSBRNzcgMzY3IDc1IDM3OSBRNzMgMzY3IDYxIDM2NSBRNzMgMzYzIDc1IDM1MVoiIGZpbGw9IiNhMzViNzIiLz48ZyBmaWxsPSIjZmZmM2U5Ij48Y2lyY2xlIGN4PSIxMTYiIGN5PSIyMjgiIHI9IjQiLz48Y2lyY2xlIGN4PSI0ODUiIGN5PSIyMTAiIHI9IjUiLz48Y2lyY2xlIGN4PSI0MzAiIGN5PSIxNTUiIHI9IjMiLz48L2c+PC9zdmc+" width="600" height="600" alt="Ilustração de um bolo rosa de morango sobre um prato, cercado de estrelas">
+                <figcaption class="selo">✦ Feito para celebrar</figcaption>
+            </figure>
+        </section>
+        <div class="faixa"><div class="container"><span>Produção artesanal</span><span>Sabores criativos</span><span>Encomendas personalizadas</span></div></div>
+        <!-- Cardápio com cartões semânticos de produtos -->
+        <section class="container secao" id="cardapio" aria-labelledby="titulo-cardapio">
+            <div class="secao-titulo"><p class="rotulo">Nosso cardápio</p><h2 id="titulo-cardapio">Encontre seu novo favorito.</h2><p class="subtexto">Escolha suas delícias e monte uma sacola para a próxima celebração.</p></div>
+            <div class="produtos">
+                <article class="produto">
+                    <figure><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0ODAiIGZpbGw9IiNmNGQ2ZGMiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyMDciIHI9IjE4MCIgZmlsbD0iI2ZiZThlOCIvPjxlbGxpcHNlIGN4PSIzMjAiIGN5PSIzNjciIHJ4PSIyMzYiIHJ5PSI1MyIgZmlsbD0iI2QzYTdhZiIvPjxlbGxpcHNlIGN4PSIzMjAiIGN5PSIzNTUiIHJ4PSIyMjgiIHJ5PSI0NiIgZmlsbD0iI2ZmZjdlZiIvPjxwYXRoIGQ9Ik0xNzIgMjI2IDM4OCAxNjQgNDcxIDIyMSAyNTggMjg5WiIgZmlsbD0iI2ZmZThkNyIvPjxwYXRoIGQ9Ik0xNzIgMjI2IDI1OCAyODkgMjU4IDM2MSAxNzIgMzA0WiIgZmlsbD0iI2RiOGI5ZiIvPjxwYXRoIGQ9Ik0yNTggMjg5IDQ3MSAyMjFWMjkzTDI1OCAzNjFaIiBmaWxsPSIjZDk4ZGExIi8+PHBhdGggZD0iTTI1OCAzMDcgNDcxIDIzOVYyNTZMMjU4IDMyNFoiIGZpbGw9IiNmZmY0ZTUiLz48cGF0aCBkPSJNMjU4IDM0MCA0NzEgMjcyVjI4NUwyNTggMzUzWiIgZmlsbD0iI2ZmZjRlNSIvPjxwYXRoIGQ9Ik0xNzIgMjQ1IDI1OCAzMDdWMzI0TDE3MiAyNjJaIiBmaWxsPSIjZmZmNGU1Ii8+PHBhdGggZD0iTTE3MiAyNzggMjU4IDM0MFYzNTNMMTcyIDI5MVoiIGZpbGw9IiNmZmY0ZTUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMjkgMTYxKSBzY2FsZSgwLjkpIj48cGF0aCBkPSJNMCA4Qy0yOC0yMi00MyA5LTIyIDMyTDAgNTQgMjIgMzJDNDMgOSAyOC0yMiAwIDhaIiBmaWxsPSIjYWQzYzUxIi8+PHBhdGggZD0iTTAgOC0xNy04IDAtNCAxNS0xMCA4IDcgMCAxMloiIGZpbGw9IiM0MDY0NGIiLz48ZyBmaWxsPSIjZjRiYjllIj48Y2lyY2xlIGN4PSItMTMiIGN5PSIxNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTgiIHI9IjIiLz48Y2lyY2xlIGN4PSIwIiBjeT0iMzEiIHI9IjIiLz48L2c+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4MCAxNzkpIHNjYWxlKDAuNikiPjxwYXRoIGQ9Ik0wIDhDLTI4LTIyLTQzIDktMjIgMzJMMCA1NCAyMiAzMkM0MyA5IDI4LTIyIDAgOFoiIGZpbGw9IiNhZDNjNTEiLz48cGF0aCBkPSJNMCA4LTE3LTggMC00IDE1LTEwIDggNyAwIDEyWiIgZmlsbD0iIzQwNjQ0YiIvPjxnIGZpbGw9IiNmNGJiOWUiPjxjaXJjbGUgY3g9Ii0xMyIgY3k9IjE1IiByPSIyIi8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxOCIgcj0iMiIvPjxjaXJjbGUgY3g9IjAiIGN5PSIzMSIgcj0iMiIvPjwvZz48L2c+PHBhdGggZD0iTTEyMiAxMTIgUTEyNCAxMzAgMTQyIDEzMiBRMTI0IDEzNCAxMjIgMTUyIFExMjAgMTM0IDEwMiAxMzIgUTEyMCAxMzAgMTIyIDExMloiIGZpbGw9IiNmZmY5ZjAiLz48cGF0aCBkPSJNNTA3IDkwIFE1MDkgMTE0IDUzMyAxMTYgUTUwOSAxMTggNTA3IDE0MiBRNTA1IDExOCA0ODEgMTE2IFE1MDUgMTE0IDUwNyA5MFoiIGZpbGw9IiNmZmY5ZjAiLz48L3N2Zz4=" width="640" height="480" alt="Fatia de bolo de morango com creme e camadas rosadas" loading="lazy"></figure>
+                    <div class="produto-info"><p class="rotulo">01 · Fatia artesanal</p><h3>Bolo Nebulosa</h3><p>Massa de baunilha, creme suave e morangos.</p><div class="produto-rodape"><span class="preco">R$ 18,90</span><button class="adicionar" type="button" data-produto="bolo" aria-label="Adicionar Bolo Nebulosa à sacola">+ Adicionar</button></div></div>
+                </article>
+                <article class="produto">
+                    <figure><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0ODAiIGZpbGw9IiNlYmQ2YmUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyMjEiIHI9IjE3OCIgZmlsbD0iI2Y3ZThkNSIvPjxlbGxpcHNlIGN4PSIzMjEiIGN5PSIzNzUiIHJ4PSIyMjQiIHJ5PSI0NSIgZmlsbD0iI2MyYTM4ZSIvPjxlbGxpcHNlIGN4PSIzMjEiIGN5PSIzNjEiIHJ4PSIyMjAiIHJ5PSI0MyIgZmlsbD0iI2ZmZjNlNCIvPjxnIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNTUgMjc1IDMyNCAyMjggNDgwIDI3NSAzMDkgMzI2WiIgZmlsbD0iIzcwNDUzNiIvPjxwYXRoIGQ9Ik0xNTUgMjc1VjMyNkwzMDkgMzc3VjMyNloiIGZpbGw9IiM1MDMwMjciLz48cGF0aCBkPSJNMzA5IDMyNiA0ODAgMjc1VjMyNkwzMDkgMzc3WiIgZmlsbD0iIzQ0MjgyMCIvPjxwYXRoIGQ9Ik0xOTAgMjEwIDM1MyAxNjMgNDkwIDIxMyAzMzAgMjY1WiIgZmlsbD0iIzkzNjA0YiIvPjxwYXRoIGQ9Ik0xOTAgMjEwVjI2NEwzMzAgMzE1VjI2NVoiIGZpbGw9IiM1YzM4MmMiLz48cGF0aCBkPSJNMzMwIDI2NSA0OTAgMjEzVjI2N0wzMzAgMzE1WiIgZmlsbD0iIzRjMmUyNCIvPjxwYXRoIGQ9Ik0xNTkgMTU3IDMxOSAxMTAgNDY1IDE2MCAzMDQgMjE0WiIgZmlsbD0iIzgxNTAzZSIvPjxwYXRoIGQ9Ik0xNTkgMTU3VjIwOUwzMDQgMjYwVjIxNFoiIGZpbGw9IiM1NjMyMjgiLz48cGF0aCBkPSJNMzA0IDIxNCA0NjUgMTYwVjIxMkwzMDQgMjYwWiIgZmlsbD0iIzQ4MjkxZiIvPjwvZz48ZyBzdHJva2U9IiNjMThiNzEiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSI+PHBhdGggZD0ibTIwMiAxNTUgMzggMTIgMTUtMjAgMzIgMTMgMjUtMTggMzUgMTEgMTgtMjAgMzAgMTAiLz48cGF0aCBkPSJtMjQ1IDE4MCAyNSAxMSAzOS0xMyAzMCA2IDI1LTE1IDI1IDQiLz48L2c+PGcgZmlsbD0iIzM5MjUxZSI+PHBhdGggZD0ibTI1MCAxMzAgMjUtOCAxOSA5LTI0IDlaIi8+PHBhdGggZD0ibTM1MCAxNTMgMjctOSAyMyA5LTI2IDEwWiIvPjxwYXRoIGQ9Im0zMDQgMTY1IDIwLTYgMTYgOC0yMCA4WiIvPjwvZz48cGF0aCBkPSJNMTEyIDg4IFExMTQgMTA4IDEzNCAxMTAgUTExNCAxMTIgMTEyIDEzMiBRMTEwIDExMiA5MCAxMTAgUTExMCAxMDggMTEyIDg4WiIgZmlsbD0iI2ZmZjhlYyIvPjxwYXRoIGQ9Ik01MjAgOTggUTUyMiAxMjQgNTQ4IDEyNiBRNTIyIDEyOCA1MjAgMTU0IFE1MTggMTI4IDQ5MiAxMjYgUTUxOCAxMjQgNTIwIDk4WiIgZmlsbD0iI2ZmZjhlYyIvPjwvc3ZnPg==" width="640" height="480" alt="Brownies de chocolate empilhados com pedaços de chocolate" loading="lazy"></figure>
+                    <div class="produto-info"><p class="rotulo">02 · Chocolate</p><h3>Brownie Eclipse</h3><p>Chocolate intenso, casquinha delicada e interior macio.</p><div class="produto-rodape"><span class="preco">R$ 12,90</span><button class="adicionar" type="button" data-produto="brownie" aria-label="Adicionar Brownie Eclipse à sacola">+ Adicionar</button></div></div>
+                </article>
+                <article class="produto">
+                    <figure><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0ODAiIGZpbGw9IiNkY2U4Y2UiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIyMTAiIHI9IjE3NSIgZmlsbD0iI2VkZjNkZiIvPjxlbGxpcHNlIGN4PSIzMjAiIGN5PSIzNjkiIHJ4PSIyMjAiIHJ5PSI0NyIgZmlsbD0iI2I5YzdhNyIvPjxlbGxpcHNlIGN4PSIzMjAiIGN5PSIzNTUiIHJ4PSIyMTUiIHJ5PSI0MiIgZmlsbD0iI2ZmZjllOSIvPjxwYXRoIGQ9Ik0xNTEgMjQ4IDE3MSAzMjFRMzIwIDM5NyA0NjkgMzIxTDQ4OSAyNDhaIiBmaWxsPSIjYmQ4NjUwIi8+PGVsbGlwc2UgY3g9IjMyMCIgY3k9IjI0OSIgcng9IjE2OSIgcnk9Ijc0IiBmaWxsPSIjZDhhNzY4Ii8+PGVsbGlwc2UgY3g9IjMyMCIgY3k9IjI0NCIgcng9IjE1MSIgcnk9IjYxIiBmaWxsPSIjZjhlN2ExIi8+PGcgZmlsbD0iI2ZmZjhlNCI+PHBhdGggZD0iTTIwNSAyNTBxLTIyLTI1IDAtMzYgMTAtMjIgMjAgMCAyNCAxMyAwIDM2WiIvPjxwYXRoIGQ9Ik0yNzkgMjU0cS0yMi0yNSAwLTM2IDEwLTIyIDIwIDAgMjQgMTMgMCAzNloiLz48cGF0aCBkPSJNMzUzIDI1NHEtMjItMjUgMC0zNiAxMC0yMiAyMCAwIDI0IDEzIDAgMzZaIi8+PHBhdGggZD0iTTQyMSAyNTBxLTIyLTI1IDAtMzYgMTAtMjIgMjAgMCAyNCAxMyAwIDM2WiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMjggMTg1KSByb3RhdGUoLTIwKSI+PGNpcmNsZSByPSI2NCIgZmlsbD0iIzYxODY0ZSIvPjxjaXJjbGUgcj0iNTYiIGZpbGw9IiNmOGYzY2IiLz48ZyBmaWxsPSIjYjlkMzdkIj48cGF0aCBkPSJNMC00OSA1LTYgNDItMjVBNDkgNDkgMCAwIDAgMC00OVoiLz48cGF0aCBkPSJNNDUtMTkgOSAwIDQzIDI0QTQ5IDQ5IDAgMCAwIDQ1LTE5WiIvPjxwYXRoIGQ9Ik0zOSAzMCA1IDcgMCA0OUE0OSA0OSAwIDAgMCAzOSAzMFoiLz48cGF0aCBkPSJNLTcgNDgtNiA3LTQzIDIzQTQ5IDQ5IDAgMCAwLTcgNDhaIi8+PHBhdGggZD0iTS00NyAxNi0xMCAwLTQzLTI2QTQ5IDQ5IDAgMCAwLTQ3IDE2WiIvPjxwYXRoIGQ9Ik0tMzgtMzEtNC03LTctNDlBNDkgNDkgMCAwIDAtMzgtMzFaIi8+PC9nPjwvZz48cGF0aCBkPSJNMTEwIDEyMSBRMTEyIDE0MyAxMzQgMTQ1IFExMTIgMTQ3IDExMCAxNjkgUTEwOCAxNDcgODYgMTQ1IFExMDggMTQzIDExMCAxMjFaIiBmaWxsPSIjZmZmYWYwIi8+PHBhdGggZD0iTTUyMCAxMDAgUTUyMiAxMjAgNTQyIDEyMiBRNTIyIDEyNCA1MjAgMTQ0IFE1MTggMTI0IDQ5OCAxMjIgUTUxOCAxMjAgNTIwIDEwMFoiIGZpbGw9IiNmZmZhZjAiLz48L3N2Zz4=" width="640" height="480" alt="Tortinha de limão com creme e uma rodela de limão" loading="lazy"></figure>
+                    <div class="produto-info"><p class="rotulo">03 · Sobremesa</p><h3>Torta Lua de Limão</h3><p>Base crocante, creme cítrico e cobertura leve.</p><div class="produto-rodape"><span class="preco">R$ 16,90</span><button class="adicionar" type="button" data-produto="torta" aria-label="Adicionar Torta Lua de Limão à sacola">+ Adicionar</button></div></div>
+                </article>
+            </div>
+        </section>
+        <!-- Apresentação da marca e seus diferenciais -->
+        <section class="sobre secao" id="sobre" aria-labelledby="titulo-sobre">
+            <div class="container sobre-grid">
+                <figure><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0ODAiIGZpbGw9IiNlOGM2YjIiLz48cmVjdCB4PSI2NCIgeT0iNDAiIHdpZHRoPSI1MTIiIGhlaWdodD0iMzcwIiByeD0iMTgwIiBmaWxsPSIjZjdlNWQ0Ii8+PHBhdGggZD0iTTAgMzM0SDY0MFY0ODBIMFoiIGZpbGw9IiNjOTlkN2UiLz48ZWxsaXBzZSBjeD0iMzE1IiBjeT0iMzkwIiByeD0iMjM1IiByeT0iMzIiIGZpbGw9IiNhYTc2NWUiIG9wYWNpdHk9Ii40Ii8+PHBhdGggZD0iTTE1NSAyNDVINDM2UTQyNSAzNjkgMjk1IDM3N1ExNjUgMzY5IDE1NSAyNDVaIiBmaWxsPSIjYWQ1OTZlIi8+PGVsbGlwc2UgY3g9IjI5NSIgY3k9IjI0NSIgcng9IjE0MCIgcnk9IjQyIiBmaWxsPSIjNzEzYzRjIi8+PGVsbGlwc2UgY3g9IjI5NSIgY3k9IjI0NiIgcng9IjEyNSIgcnk9IjMwIiBmaWxsPSIjZjVkNmE2Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzQwIDIzNikgcm90YXRlKDM1KSI+PHJlY3QgeD0iLTEwIiB5PSItMTgwIiB3aWR0aD0iMjAiIGhlaWdodD0iMTE1IiByeD0iMTAiIGZpbGw9IiM4MDY0NTMiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNiNDkzODAiIHN0cm9rZS13aWR0aD0iNSI+PGVsbGlwc2UgY3k9Ii0yMCIgcng9IjI2IiByeT0iNTUiLz48ZWxsaXBzZSBjeT0iLTIwIiByeD0iMTMiIHJ5PSI1NSIvPjwvZz48L2c+PHBhdGggZD0iTTc5IDI5OUgxMzJMMTQyIDM2Nkg2OFoiIGZpbGw9IiNmZmY2ZTciLz48ZWxsaXBzZSBjeD0iMTA1IiBjeT0iMzAwIiByeD0iMjciIHJ5PSI4IiBmaWxsPSIjZDhiNjhiIi8+PHJlY3QgeD0iNDY1IiB5PSIyOTYiIHdpZHRoPSIxMDUiIGhlaWdodD0iNjciIHJ4PSIxMCIgZmlsbD0iI2UyYjI3ZSIvPjxwYXRoIGQ9Ik00NjkgMzA5SDU2Nk00ODAgMzAwVjM1N001MDUgMzAwVjM1N001MzAgMzAwVjM1N001NTUgMzAwVjM1NyIgc3Ryb2tlPSIjYTg2YTQzIiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0OTkgMjc4KSBzY2FsZSgwLjU1KSI+PHBhdGggZD0iTTAgOEMtMjgtMjItNDMgOS0yMiAzMkwwIDU0IDIyIDMyQzQzIDkgMjgtMjIgMCA4WiIgZmlsbD0iI2FkM2M1MSIvPjxwYXRoIGQ9Ik0wIDgtMTctOCAwLTQgMTUtMTAgOCA3IDAgMTJaIiBmaWxsPSIjNDA2NDRiIi8+PGcgZmlsbD0iI2Y0YmI5ZSI+PGNpcmNsZSBjeD0iLTEzIiBjeT0iMTUiIHI9IjIiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE4IiByPSIyIi8+PGNpcmNsZSBjeD0iMCIgY3k9IjMxIiByPSIyIi8+PC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NTEgMjgxKSBzY2FsZSgwLjUpIj48cGF0aCBkPSJNMCA4Qy0yOC0yMi00MyA5LTIyIDMyTDAgNTQgMjIgMzJDNDMgOSAyOC0yMiAwIDhaIiBmaWxsPSIjYWQzYzUxIi8+PHBhdGggZD0iTTAgOC0xNy04IDAtNCAxNS0xMCA4IDcgMCAxMloiIGZpbGw9IiM0MDY0NGIiLz48ZyBmaWxsPSIjZjRiYjllIj48Y2lyY2xlIGN4PSItMTMiIGN5PSIxNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTgiIHI9IjIiLz48Y2lyY2xlIGN4PSIwIiBjeT0iMzEiIHI9IjIiLz48L2c+PC9nPjxwYXRoIGQ9Ik0xMDUgOTcgUTEwNyAxMTggMTI4IDEyMCBRMTA3IDEyMiAxMDUgMTQzIFExMDMgMTIyIDgyIDEyMCBRMTAzIDExOCAxMDUgOTdaIiBmaWxsPSIjZmZmOGVjIi8+PHBhdGggZD0iTTUxNyA3NyBRNTE5IDEwMiA1NDQgMTA0IFE1MTkgMTA2IDUxNyAxMzEgUTUxNSAxMDYgNDkwIDEwNCBRNTE1IDEwMiA1MTcgNzdaIiBmaWxsPSIjZmZmOGVjIi8+PC9zdmc+" width="640" height="480" alt="Ilustração de uma bancada de confeitaria com tigela, batedor e ingredientes" loading="lazy"></figure>
+                <div class="sobre-texto"><p class="rotulo">Nossa essência</p><h2 id="titulo-sobre">Carinho em cada detalhe.</h2><p class="subtexto">A Doce Órbita é um conceito de confeitaria que une sabores familiares a uma identidade inspirada no céu. A proposta é criar doces que tragam alegria a aniversários, encontros e pequenas pausas do cotidiano.</p><ul class="diferenciais"><li>Receitas com identidade própria</li><li>Apresentação cuidadosa</li><li>Opções para diferentes celebrações</li></ul><div><a class="botao botao-secundario" href="#contato">Conhecer as encomendas</a></div></div>
+            </div>
+        </section>
+        <!-- Formulário demonstrativo: validação nativa e resumo local -->
+        <section class="container secao contato-grid" id="contato" aria-labelledby="titulo-contato">
+            <div class="contato-texto"><p class="rotulo">Vamos celebrar?</p><h2 id="titulo-contato">Seu momento merece um doce.</h2><p class="subtexto">Monte um pedido ou conte o que você gostaria de encomendar no formulário.</p><p class="nota">Este é um projeto acadêmico de uma marca fictícia. Não são realizados pagamentos nem pedidos comerciais.</p></div>
+            <form class="formulario" id="formulario">
+                <div class="campo"><label for="nome">Seu nome</label><input type="text" id="nome" name="nome" autocomplete="name" placeholder="Digite seu nome" required maxlength="100"></div>
+                <div class="campo"><label for="email">E-mail</label><input type="email" id="email" name="email" autocomplete="email" placeholder="voce@exemplo.com" required></div>
+                <div class="campo"><label for="assunto">Tipo de encomenda</label><select id="assunto" name="assunto" required><option value="">Selecione uma opção</option><option>Pedido do cardápio</option><option>Bolo personalizado</option><option>Evento ou aniversário</option><option>Outros assuntos</option></select></div>
+                <div class="campo"><label for="mensagem">Sua mensagem</label><textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre seu pedido..." required maxlength="1500"></textarea></div>
+                <button class="botao" type="submit">Simular solicitação</button><p class="nota">Demonstração local: nenhuma informação é enviada a um servidor.</p><p class="retorno" id="retorno" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer><div class="container rodape"><a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">✦</span> Doce Órbita</a><p>© 2026 Doce Órbita · Projeto acadêmico de Web Design.</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+    <!-- Modal nativo: suporta fechamento por Escape e controle de foco -->
+    <dialog id="carrinho" aria-labelledby="titulo-carrinho">
+        <div class="modal-topo"><h2 id="titulo-carrinho">Sua sacola</h2><button class="fechar" id="fechar-carrinho" type="button" aria-label="Fechar sacola">×</button></div>
+        <p class="subtexto" id="vazio">Sua sacola está vazia.</p>
+        <ul id="itens-carrinho"></ul><div class="total"><span>Total</span><span id="total">R$ 0,00</span></div>
+        <button class="botao" id="finalizar" type="button" disabled>Continuar para encomenda</button>
+    </dialog>
+    <div class="aviso" id="aviso" role="status" hidden></div>
+    <script>
+        'use strict';
+        // Menu responsivo: alterna a navegação e atualiza os atributos de acessibilidade.
+        const menu = document.getElementById('menu');
+        const menuBtn = document.getElementById('menu-btn');
+        function alternarMenu(aberto) {
+            menu.classList.toggle('aberto', aberto);
+            menuBtn.setAttribute('aria-expanded', String(aberto));
+            menuBtn.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+            menuBtn.textContent = aberto ? '×' : '☰';
+        }
+        menuBtn.addEventListener('click', () => alternarMenu(!menu.classList.contains('aberto')));
+        menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => alternarMenu(false)));
+
+        // Valores em centavos evitam imprecisões de ponto flutuante nos cálculos.
+        const catalogo = {
+            bolo: { nome: 'Bolo Nebulosa', preco: 1890 },
+            brownie: { nome: 'Brownie Eclipse', preco: 1290 },
+            torta: { nome: 'Torta Lua de Limão', preco: 1690 }
+        };
+        const sacola = new Map();
+        try {
+            const dados = JSON.parse(sessionStorage.getItem('doce-orbita-sacola') || '[]');
+            for (const [id, qtd] of dados) {
+                if (Object.hasOwn(catalogo, id) && Number.isInteger(qtd) && qtd > 0 && qtd <= 999) {
+                    sacola.set(id, qtd);
+                }
+            }
+        } catch { /* A sacola continua funcionando se o armazenamento estiver indisponível. */ }
+        const moeda = centavos => (centavos / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        const modal = document.getElementById('carrinho');
+        const lista = document.getElementById('itens-carrinho');
+        const aviso = document.getElementById('aviso');
+        const finalizar = document.getElementById('finalizar');
+        let temporizador;
+        function mostrarAviso(texto) {
+            aviso.textContent = texto;
+            aviso.hidden = false;
+            clearTimeout(temporizador);
+            temporizador = setTimeout(() => { aviso.hidden = true; }, 2400);
+        }
+        function calcularTotal() {
+            return [...sacola].reduce((total, [id, qtd]) => total + catalogo[id].preco * qtd, 0);
+        }
+        function alterarQuantidade(id, delta) {
+            const qtd = Math.min(999, (sacola.get(id) || 0) + delta);
+            if (qtd <= 0) sacola.delete(id);
+            else sacola.set(id, qtd);
+            renderizarSacola();
+        }
+        function renderizarSacola() {
+            try { sessionStorage.setItem('doce-orbita-sacola', JSON.stringify([...sacola])); } catch { /* Sem armazenamento. */ }
+            const focoAnterior = document.activeElement?.dataset.acao;
+            lista.replaceChildren();
+            let quantidadeTotal = 0;
+            for (const [id, qtd] of sacola) {
+                quantidadeTotal += qtd;
+                const item = document.createElement('li');
+                item.className = 'item-carrinho';
+                const texto = document.createElement('div');
+                const nome = document.createElement('strong');
+                nome.textContent = catalogo[id].nome;
+                const subtotal = document.createElement('p');
+                subtotal.textContent = moeda(catalogo[id].preco * qtd);
+                texto.append(nome, subtotal);
+                const controles = document.createElement('div');
+                controles.className = 'quantidade';
+                const numero = document.createElement('span');
+                numero.textContent = qtd;
+                function criarBotao(delta, simbolo, rotulo) {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.textContent = simbolo;
+                    btn.dataset.acao = id + ':' + delta;
+                    btn.setAttribute('aria-label', rotulo + ' ' + catalogo[id].nome);
+                    btn.addEventListener('click', () => alterarQuantidade(id, delta));
+                    return btn;
+                }
+                controles.append(criarBotao(-1, '−', 'Remover uma unidade de'), numero, criarBotao(1, '+', 'Adicionar uma unidade de'));
+                item.append(texto, controles);
+                lista.append(item);
+            }
+            document.getElementById('contador').textContent = quantidadeTotal;
+            document.getElementById('total').textContent = moeda(calcularTotal());
+            document.getElementById('vazio').hidden = sacola.size > 0;
+            finalizar.disabled = sacola.size === 0;
+            if (modal.open && focoAnterior) {
+                const alvo = [...lista.querySelectorAll('button')].find(btn => btn.dataset.acao === focoAnterior);
+                (alvo || document.getElementById('fechar-carrinho')).focus();
+            }
+        }
+        document.querySelectorAll('.adicionar').forEach(botao => {
+            botao.addEventListener('click', () => {
+                const id = botao.dataset.produto;
+                alterarQuantidade(id, 1);
+                mostrarAviso(catalogo[id].nome + ' adicionado à sacola!');
+            });
+        });
+        document.getElementById('abrir-carrinho').addEventListener('click', () => modal.showModal());
+        document.getElementById('fechar-carrinho').addEventListener('click', () => modal.close());
+        // O botão de encomenda transfere a seleção ao formulário, sem enviar dados.
+        finalizar.addEventListener('click', () => {
+            const resumo = [...sacola].map(([id, qtd]) => `${qtd} × ${catalogo[id].nome}`).join('\n');
+            document.getElementById('assunto').value = 'Pedido do cardápio';
+            document.getElementById('mensagem').value = `Gostaria de encomendar:\n${resumo}\nTotal estimado: ${moeda(calcularTotal())}`;
+            modal.close();
+            document.getElementById('contato').scrollIntoView();
+            document.getElementById('nome').focus({ preventScroll: true });
+        });
+        renderizarSacola();
+        document.getElementById('formulario').addEventListener('submit', evento => {
+            evento.preventDefault();
+            document.getElementById('retorno').textContent = 'Solicitação simulada com sucesso! Nenhum dado foi enviado. Você pode revisar suas informações acima.';
+        });
+    </script>
+</body>
+</html>
