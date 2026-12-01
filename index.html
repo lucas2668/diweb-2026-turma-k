@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIWEB 2026 - Turma K</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            margin: 0;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .pastas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .pasta {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            text-decoration: none;
+            color: #0f172a;
+            font-weight: bold;
+            box-shadow: 0 4px 10px #00000015;
+            transition: 0.3s;
+        }
+
+        .pasta:hover {
+            background: #2563eb;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .icone {
+            font-size: 50px;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DIWEB 2026 - Turma K</h1>
+        <p>Projetos de Desenvolvimento Web</p>
+    </header>
+
+    <main>
+        <h2>Minhas atividades</h2>
+
+        <div class="pastas">
+
+            <a class="pasta" href="unidade01/">
+                <span class="icone">📁</span>
+                Unidade 01
+            </a>
+
+            <a class="pasta" href="unidade02/">
+                <span class="icone">📁</span>
+                Unidade 02
+            </a>
+
+            <a class="pasta" href="unidade03/">
+                <span class="icone">📁</span>
+                Unidade 03
+            </a>
+
+            <a class="pasta" href="AVALIAÇÃO 03 - PRÁTICA/">
+                <span class="icone">📁</span>
+                Avaliação 03 - Prática
+            </a>
+
+            <a class="pasta" href="AVALIAÇÃO 04 - PRÁTICA/">
+                <span class="icone">📁</span>
+                Avaliação 04 - Prática
+            </a>
+
+        </div>
+    </main>
+
+    <footer>
+        Desenvolvimento Web | Turma K - 2026
+    </footer>
+
+</body>
+</html>
